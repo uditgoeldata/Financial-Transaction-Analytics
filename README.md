@@ -55,11 +55,12 @@ The SQL analysis scripts cover:
   - business_insights.md
 
 ## How to run
+
 1. Install MySQL 8.0 or later.
-2. Create the database and tables using the schema script.
-3. Load the synthetic data using the data-generation scripts or source files supplied with the project.
-4. Run the data-validation script.
-5. Run the analysis scripts in numerical order.
+2. Execute SQL/01_database_schema.sql to create the database and tables.
+3. Execute SQL/03_synthetic_data.sql to load the synthetic dataset.
+4. Execute SQL/02_data_validation.sql to validate the loaded data.
+5. Run the analysis scripts in the SQL folder, from 03 to 09.
 
 Update the script paths and loading instructions if your final data-generation workflow differs.
 
