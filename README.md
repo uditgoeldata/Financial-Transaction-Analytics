@@ -48,10 +48,9 @@ Financial_Transaction_Analytics/
 │   ├── 07_merchant_performance_analysis.sql
 │   ├── 08_fraud_analysis.sql
 │   └── 09_declined_transaction_analysis.sql
-├── Documentation/
-│   ├── data_dictionary.md
-│   └── business_insights.md
-```
+└── Documentation/
+    ├── data_dictionary.md
+    └── business_insights.md
 
 ## How to run
 1. Install MySQL 8.0 or later.
