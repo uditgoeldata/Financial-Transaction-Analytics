@@ -35,12 +35,12 @@ The SQL analysis scripts cover:
 7. Declined transaction analysis
 
 ## Repository structure
-```text
 Financial_Transaction_Analytics/
 ├── README.md
 ├── SQL/
 │   ├── 01_database_schema.sql
 │   ├── 02_data_validation.sql
+│   ├── 03_synthetic_data.sql
 │   ├── 03_overall_transaction_analysis.sql
 │   ├── 04_monthly_transaction_analysis.sql
 │   ├── 05_customer_behaviour_analysis.sql
@@ -51,8 +51,6 @@ Financial_Transaction_Analytics/
 ├── Documentation/
 │   ├── data_dictionary.md
 │   └── business_insights.md
-└── PowerBI/
-    └── (to be added later, if completed)
 ```
 
 ## How to run
