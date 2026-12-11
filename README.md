@@ -62,8 +62,6 @@ The SQL analysis scripts cover:
 4. Execute SQL/02_data_validation.sql to validate the loaded data.
 5. Run the analysis scripts in the SQL folder, from 03 to 09.
 
-Update the script paths and loading instructions if your final data-generation workflow differs.
-
 ## Key definitions
 - **Transaction attempt:** One row in the `transactions` table.
 - **Approved purchase value:** Sum of `transaction_amount` where `transaction_status = 'Approved'` and `transaction_type = 'Purchase'`.
