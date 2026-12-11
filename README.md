@@ -35,22 +35,24 @@ The SQL analysis scripts cover:
 7. Declined transaction analysis
 
 ## Repository structure
-Financial_Transaction_Analytics/
-├── README.md
-├── SQL/
-│   ├── 01_database_schema.sql
-│   ├── 02_data_validation.sql
-│   ├── 03_synthetic_data.sql
-│   ├── 03_overall_transaction_analysis.sql
-│   ├── 04_monthly_transaction_analysis.sql
-│   ├── 05_customer_behaviour_analysis.sql
-│   ├── 06_card_performance_analysis.sql
-│   ├── 07_merchant_performance_analysis.sql
-│   ├── 08_fraud_analysis.sql
-│   └── 09_declined_transaction_analysis.sql
-└── Documentation/
-    ├── data_dictionary.md
-    └── business_insights.md
+
+**Main folder:** Financial_Transaction_Analytics
+
+- **README.md**
+- **SQL/**
+  - 01_database_schema.sql
+  - 02_data_validation.sql
+  - 03_synthetic_data.sql
+  - 03_overall_transaction_analysis.sql
+  - 04_monthly_transaction_analysis.sql
+  - 05_customer_behaviour_analysis.sql
+  - 06_card_performance_analysis.sql
+  - 07_merchant_performance_analysis.sql
+  - 08_fraud_analysis.sql
+  - 09_declined_transaction_analysis.sql
+- **Documentation/**
+  - data_dictionary.md
+  - business_insights.md
 
 ## How to run
 1. Install MySQL 8.0 or later.
