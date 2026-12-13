@@ -77,9 +77,13 @@ The SQL analysis scripts cover:
 - The project is designed as a simplified portfolio exercise. It does not model every operational rule of a real card issuer.
 - Add only findings that have been verified from the actual query outputs. Do not describe illustrative or assumed values as project results.
 
-## Project status
-- MySQL schema and synthetic data: created.
-- Data validation: performed; retain the validation SQL and actual outputs as supporting evidence.
-- SQL business analysis: scripts prepared and executed.
-- Business findings and GitHub publication: to be finalised.
-- Power BI report: optional later phase.
+## Project Status
+
+- MySQL database schema: completed.
+- Synthetic dataset: generated and loaded (150,000 transactions).
+- Data validation: completed successfully.
+- SQL business analysis: 7 analysis scripts prepared and executed.
+- Business insights: documented using verified query results.
+- Data dictionary: completed.
+- GitHub repository: publicly available.
+- Power BI dashboard: planned as a possible future enhancement.
