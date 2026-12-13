@@ -63,7 +63,7 @@ One row per transaction attempt.
 | `transaction_status` | Approved, Declined, or Pending |
 | `transaction_type` | Purchase, Refund, or Reversal |
 | `fraud_flag` | Whether the transaction was flagged for review |
-| `fraud_confirmed` | Confirmation result; may be NULL when not confirmed or still pending review, depending on the generated record |
+| `fraud_confirmed` | Fraud review outcome: `TRUE` means confirmed fraud; `FALSE` means reviewed and not confirmed; `NULL` means no confirmation result is recorded. For flagged transactions, a `NULL` value represents a pending review in this dataset. For transactions that were not flagged, `NULL` means no fraud review outcome was recorded. |
 
 ## Relationships
 
