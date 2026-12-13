@@ -34,6 +34,16 @@ The SQL analysis scripts cover:
 6. Fraud analysis
 7. Declined transaction analysis
 
+## Key findings
+The following results were calculated from the synthetic dataset and verified against the SQL query outputs:
+
+- **150,000** total transaction attempts.
+- **91.95%** transaction approval rate.
+- **6.01%** transaction decline rate.
+- **740** confirmed fraud records, representing **0.49%** of all transaction attempts.
+
+These figures describe this synthetic dataset only; they are not real-world financial or fraud benchmarks. The amount associated with a flagged or confirmed-fraud transaction should not be interpreted as actual financial loss.
+
 ## Repository structure
 
 **Main folder:** Financial_Transaction_Analytics
@@ -53,6 +63,8 @@ The SQL analysis scripts cover:
 - **Documentation/**
   - data_dictionary.md
   - business_insights.md
+- **Evidence/**
+  - 17 SQL execution and result screenshots
 
 ## How to run
 
